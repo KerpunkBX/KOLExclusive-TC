@@ -56,6 +56,18 @@
   .bx-prize .bx-img img.wide { max-width: 92%; max-height: 88%; align-self: center; }
   .bx-prize .bx-img.trio img { max-width: 40%; }
   .bx-prize .bx-img.trio img.small { max-width: 18%; }
+  .bx-winners { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+  .bx-win { border-radius: 14px; border: 1px solid var(--bx-line); background: var(--bx-panel); padding: 20px; display: grid; gap: 10px; align-content: start; }
+  .bx-win.first { border-color: rgba(15,95,254,.7); background: radial-gradient(120% 120% at 0% 0%, rgba(15,95,254,.30) 0%, var(--bx-panel) 60%); }
+  .bx-win .bx-win-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .bx-win .bx-uid { font-size: 22px; font-weight: 700; letter-spacing: .01em; }
+  .bx-win .bx-tvline { font-size: 14px; color: var(--bx-muted); }
+  .bx-win .bx-tvline b { color: var(--bx-fg); font-weight: 600; }
+  .bx-win .bx-gift { font-size: 14px; font-weight: 600; color: var(--bx-fg); padding-top: 10px; border-top: 1px solid var(--bx-line); }
+  .bx-win.none .bx-uid { color: var(--bx-muted); font-size: 18px; }
+  .bx-win.none .bx-gift { color: var(--bx-muted); font-weight: 500; }
+  .bx-win.first .bx-rank { background: var(--bx-blue); }
+  .bx-qual { font-size: 12px; font-weight: 600; padding: 3px 9px; border-radius: 999px; color: var(--bx-green); background: rgba(45,232,42,.1); }
   .bx-prize .bx-cap { padding: 14px 16px 16px; border-top: 1px solid var(--bx-line); background: rgba(10,11,13,.55); }
   .bx-rank { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
     padding: 3px 8px; border-radius: 6px; background: rgba(255,255,255,.08); color: var(--bx-fg); }
@@ -136,6 +148,30 @@
       <article class="bx-prize">
         <div class="bx-img trio"><img alt="BingX backpack" src="img/bag.webp"><img alt="BingX black shirt" src="img/shirt.webp"><img class="small" alt="BingX tumbler" src="img/tumbler.webp"></div>
         <div class="bx-cap"><span class="bx-rank">Top 3</span><h3>BingX bag, tumbler + shirt</h3></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="bx-section" id="winners">
+    <h2>Winners</h2>
+    <div class="bx-winners">
+      <article class="bx-win first">
+        <div class="bx-win-top"><span class="bx-rank">Top 1</span><span class="bx-qual">Qualified</span></div>
+        <div class="bx-uid">39***782</div>
+        <div class="bx-tvline">Trading volume: <b>1,925,557 USDT</b></div>
+        <div class="bx-gift">Wins the Beats headset</div>
+      </article>
+      <article class="bx-win">
+        <div class="bx-win-top"><span class="bx-rank">Top 2</span><span class="bx-qual">Qualified</span></div>
+        <div class="bx-uid">39***686</div>
+        <div class="bx-tvline">Trading volume: <b>1,443,369 USDT</b></div>
+        <div class="bx-gift">Wins the Sony ULT speaker</div>
+      </article>
+      <article class="bx-win none">
+        <div class="bx-win-top"><span class="bx-rank">Top 3</span></div>
+        <div class="bx-uid">No qualifier</div>
+        <div class="bx-tvline">No other participant reached the 1M USDT minimum.</div>
+        <div class="bx-gift">BingX bag, tumbler + shirt not awarded</div>
       </article>
     </div>
   </section>
